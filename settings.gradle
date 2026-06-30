@@ -1,0 +1,3 @@
+rootProject.name = 'circuit-breaker-demo'
+include 'doctor-service'
+include 'appointment-service'
